@@ -63,3 +63,11 @@ Then: *"Copy that — clone novatron.example completely, then rebrand it as my s
 - Structure, layout, styling: cloned in full. Third-party text, images, logos: placeholders until rebranded
 - No login walls, paywalls, or DRM — public pages only
 - Output stays dependency-free, build-free, and hand-editable
+
+## Credits
+
+Idea credit where it's due: inspired by the concept of agent skills for studying
+and remaking software. The blueprint method, the five-phase protocol, the
+small-agent contract, and every line of code and text here are original work by
+[@primetime-creator](https://github.com/primetime-creator), built with Vibe Code
+on Mistral.

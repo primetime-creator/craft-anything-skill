@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copy That — clone any site you own, on any agent</title>
+<meta name="description" content="Copy That is an agent skill that clones a complete website you own — every page, every stylesheet — then rebrands it as your own. Runs on any agent and any model, even a phone.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <span class="logo">Copy That ✅</span>
+  <nav>
+    <a href="#how">How it works</a>
+    <a href="#demo">Live example</a>
+    <a href="#install">Install</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="eyebrow">An agent skill that runs on ANY model</p>
+    <h1>Clone any site you own.<br>Inside and out.</h1>
+    <p class="sub">Copy That crawls every page, pulls every stylesheet, and rebuilds the
+    whole thing as clean, hand-editable code — then rebrands it as yours. Not made for
+    one expensive agent. Made for <strong>every</strong> agent, big or small — even on a phone.</p>
+    <div class="cta">
+      <a class="btn primary" href="#install">Install the skill</a>
+      <a class="btn ghost" href="#demo">See it working</a>
+    </div>
+    <p class="proof">Built on <strong>Mistral</strong> <code>mistral-small-latest</code> — small enough to power a free tier, cheap enough for a phone.</p>
+  </section>
+
+  <section id="how" class="phases">
+    <h2>Five phases. Zero improvising.</h2>
+    <p class="section-sub">Most skills quietly assume a big model will figure it out. Copy That
+    assumes the opposite: every step is an exact command, every decision is one bounded JSON
+    file, and all state lives on disk — so a small agent on a cheap plan does the same job, the same way.</p>
+    <ol class="phase-grid">
+      <li><span>1</span><h3>INVENTORY</h3><p>Crawls the whole site itself: raw HTML of every page, every linked stylesheet, full asset manifest.</p></li>
+      <li><span>2</span><h3>BLUEPRINT</h3><p>The entire site as one JSON file — page map, exact design tokens from the real CSS, shared components.</p></li>
+      <li><span>3</span><h3>REBUILD</h3><p>Clean multi-page static site built from the blueprint only: one shared stylesheet, one file per original path.</p></li>
+      <li><span>4</span><h3>COMPARE</h3><p>Per-page checklist verdicts against the source, approximations named honestly.</p></li>
+      <li><span>5</span><h3>REBRAND</h3><p>The clone becomes yours: your colors in one edit, your name, your words. The bones stay.</p></li>
+      <li class="bonus"><span>+</span><h3>ANY AGENT</h3><p>Claude Code, Cursor, Vibe Code, OpenCode — or no agent at all: a system prompt for any chat API.</p></li>
+    </ol>
+  </section>
+
+  <section id="demo" class="demo">
+    <h2>Live example — cloned from a real site</h2>
+    <p class="section-sub">This page you're reading was produced by the skill's own rules: one shared
+    stylesheet, design tokens as CSS variables, semantic HTML, no frameworks, no build step.
+    Below is the rebuilt sign-in page of the owner's real site — structure and content exact,
+    theme inferred and honestly labeled.</p>
+    <div class="frame-wrap">
+      <iframe src="demo/index.html" title="Rebuilt NOVA sign-in page" loading="lazy"></iframe>
+    </div>
+    <p class="frame-note"><a href="demo/index.html" target="_blank" rel="noopener">Open the rebuilt page full-size →</a></p>
+  </section>
+
+  <section id="install" class="install">
+    <h2>Install in one copy</h2>
+    <div class="cols">
+      <div class="col">
+        <h3>Any agent</h3>
+        <pre><code>cp -r . ~/.claude/skills/copy-that</code></pre>
+        <p>Then say: <em>"Copy that — clone mysite.com completely, then rebrand it as mine."</em></p>
+      </div>
+      <div class="col">
+        <h3>Any model, no agent</h3>
+        <pre><code>export MISTRAL_API_KEY="your-key"
+pip install -r examples/mistral/requirements.txt
+python examples/mistral/main.py</code></pre>
+        <p>That one call — system prompt + user message — is the whole product surface.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Built by <a href="https://github.com/primetime-creator">@primetime-creator</a> with Vibe Code on Mistral ·
+  inspired by the agent-skill concept · <a href="https://github.com/primetime-creator/craft-anything-skill/pull/1">source</a></p>
+</footer>
+
+</body>
+</html>
