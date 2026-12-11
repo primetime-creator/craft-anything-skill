@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual Builders — clone any site you own, on any model</title>
+<meta name="description" content="Paste a URL for a site you own. Visual Builders scans it and rebuilds it as clean code — powered by Mistral.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="top">
+  <span class="logo">Visual Builders 🔮</span>
+  <span class="tag">powered by Mistral</span>
+</header>
+
+<main>
+
+  <section class="hero">
+    <h1>Paste a URL. Get the site rebuilt.</h1>
+    <p class="sub">Visual Builders scans a site you own — pages, styles, structure — and
+    rebuilds it as clean, hand-editable code. The descendant of the Copy That skill, now a working product.</p>
+  </section>
+
+  <section class="controls">
+    <label class="own">
+      <input type="checkbox" id="own">
+      <span>I own this site or have permission to rebuild it</span>
+    </label>
+
+    <div class="row">
+      <input type="url" id="url" placeholder="https://yoursite.com" spellcheck="false">
+      <button id="go" class="btn primary">Rebuild it</button>
+    </div>
+
+    <div class="row pickers">
+      <label>Engine
+        <select id="model">
+          <option value="mistral-large-latest">Visual Builders Max — precise</option>
+          <option value="mistral-small-latest" selected>Visual Builders Mini — fast, small, any device</option>
+        </select>
+      </label>
+      <label>Mistral API key
+        <input type="password" id="key" placeholder="stays in your browser">
+      </label>
+    </div>
+    <p class="keynote">Get a key at <a href="https://console.mistral.ai" target="_blank" rel="noopener">console.mistral.ai</a> → API Keys.
+    It is sent only to Mistral through this app's server — never stored, never logged.</p>
+  </section>
+
+  <section class="progress" id="progress" hidden>
+    <ol>
+      <li data-step="scan">INVENTORY — scanning the site</li>
+      <li data-step="blueprint">BLUEPRINT — reading structure and tokens</li>
+      <li data-step="rebuild">REBUILD — generating clean code</li>
+      <li data-step="done">DONE — comparing against the source</li>
+    </ol>
+  </section>
+
+  <section class="out" id="out" hidden>
+    <div class="tabs">
+      <button class="tab on" data-t="html">index.html</button>
+      <button class="tab" data-t="css">styles.css</button>
+      <button class="tab" data-t="blueprint">blueprint.json</button>
+    </div>
+    <pre id="pane"></pre>
+    <div class="actions">
+      <button class="btn ghost" id="copy">Copy current file</button>
+      <a class="btn ghost" id="dl" download="index.html">Download current file</a>
+    </div>
+  </section>
+
+  <section class="fine">
+    <p><strong>More builders are coming.</strong> The engine picker ships with two today — Max and Mini —
+    and the protocol is the same for every model that follows. Add yours in <code>server.js</code>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Visual Builders — built by <a href="https://github.com/primetime-creator">@primetime-creator</a> with Vibe Code on Mistral.
+  Clone only what you own.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
