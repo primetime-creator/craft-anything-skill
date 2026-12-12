@@ -40,10 +40,11 @@ in a web page or a phone app and you have the hosted version.
 ## Install as an agent skill
 
 ```bash
-# Claude Code
-cp -r . ~/.claude/skills/copy-that
+# From a checkout of the repo — installs into every known host
+bash copy-that/any-agent/install.sh
 
-# Any other host: copy this folder into its skills directory
+# Or copy the folder into one host's skills directory
+cp -r copy-that ~/.claude/skills/copy-that
 ```
 
 Then: *"Copy that — clone novatron.example completely, then rebrand it as my site."*
@@ -53,6 +54,8 @@ Then: *"Copy that — clone novatron.example completely, then rebrand it as my s
 | Path | What it is |
 |---|---|
 | `SKILL.md` | The skill: 5 phases, small-agent contract, resume-from-files |
+| `any-agent/` | Host-agnostic wrapper: install into any host (Qoder, Claude Code, OpenCode, Codex, Cursor), mode detection, step ledger, resume |
+| `engine/` | The five phases as zero-dependency TypeScript: `runCopyThat(siteUrl, brand?)` → files, no shell, no agent |
 | `prompt/rebuild.system.md` | The same skill as a system prompt for any chat API or phone app |
 | `examples/mistral/main.py` | Minimal runnable Mistral call (`mistral-small-latest`) |
 | `ROADMAP.md` | Skill → hosted web app → phone app → paid tiers |

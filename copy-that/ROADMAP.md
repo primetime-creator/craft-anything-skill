@@ -3,6 +3,13 @@
 ## Phase 1 — Skill (this repo)
 - `SKILL.md` for any agent host, `prompt/rebuild.system.md` for any chat API
 - Mistral example proving the small-model path end to end
+- `any-agent/` wrapper: installs into any host, detects the host's real
+  capabilities (shell+curl / fetch tool / rendered text), and runs the phases
+  one step per turn off a file-based ledger, so a small agent on a phone or a
+  cheap plan resumes exactly where it stopped
+- `engine/`: the phases as zero-dependency TypeScript — crawl, blueprint,
+  rebuild, compare, rebrand run in code with no agent at all, callable from any
+  app (Lovable, web, phone) via one `runCopyThat(siteUrl, brand?)` call
 
 ## Phase 2 — Hosted web app
 - Paste a saved page, watch the four phases run, download the files
