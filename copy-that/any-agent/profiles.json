@@ -1,0 +1,46 @@
+{
+  "version": "1",
+  "note": "Host profiles for the copy-that any-agent wrapper. Capabilities are a starting guess, not the truth: probe per SKILL.md section 1, and on a conflict the probe wins over this file.",
+  "hosts": [
+    {
+      "id": "claude-code",
+      "skill_dir": "~/.claude/skills/copy-that",
+      "shell": true,
+      "curl": true,
+      "fetch_tool": false
+    },
+    {
+      "id": "qoder",
+      "skill_dir": "~/.qoder/skills/copy-that",
+      "shell": true,
+      "curl": true,
+      "fetch_tool": false
+    },
+    {
+      "id": "opencode",
+      "skill_dir": "~/.agents/skills/copy-that",
+      "shell": true,
+      "curl": true,
+      "fetch_tool": false
+    },
+    {
+      "id": "codex",
+      "skill_dir": "~/.codex/skills/copy-that",
+      "shell": true,
+      "curl": true,
+      "fetch_tool": false
+    },
+    {
+      "id": "cursor",
+      "skill_dir": "~/.cursor/skills/copy-that",
+      "shell": true,
+      "curl": true,
+      "fetch_tool": false
+    }
+  ],
+  "modes": {
+    "full": "shell + curl: the parent skill's exact commands run as written",
+    "fetch": "no shell: the host's URL-fetch tool replaces curl; greps become read-and-extract",
+    "structural": "rendered text only: structure-correct, styling-inferred; labeled so in every later file"
+  }
+}
