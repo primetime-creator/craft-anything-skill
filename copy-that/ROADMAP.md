@@ -7,6 +7,9 @@
   capabilities (shell+curl / fetch tool / rendered text), and runs the phases
   one step per turn off a file-based ledger, so a small agent on a phone or a
   cheap plan resumes exactly where it stopped
+- `engine/`: the phases as zero-dependency TypeScript — crawl, blueprint,
+  rebuild, compare, rebrand run in code with no agent at all, callable from any
+  app (Lovable, web, phone) via one `runCopyThat(siteUrl, brand?)` call
 
 ## Phase 2 — Hosted web app
 - Paste a saved page, watch the four phases run, download the files

@@ -55,6 +55,7 @@ Then: *"Copy that — clone novatron.example completely, then rebrand it as my s
 |---|---|
 | `SKILL.md` | The skill: 5 phases, small-agent contract, resume-from-files |
 | `any-agent/` | Host-agnostic wrapper: install into any host (Qoder, Claude Code, OpenCode, Codex, Cursor), mode detection, step ledger, resume |
+| `engine/` | The five phases as zero-dependency TypeScript: `runCopyThat(siteUrl, brand?)` → files, no shell, no agent |
 | `prompt/rebuild.system.md` | The same skill as a system prompt for any chat API or phone app |
 | `examples/mistral/main.py` | Minimal runnable Mistral call (`mistral-small-latest`) |
 | `ROADMAP.md` | Skill → hosted web app → phone app → paid tiers |
